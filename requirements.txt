@@ -1,0 +1,5 @@
+CoolProp==8.1.0
+numpy
+scipy
+matplotlib
+chemicals==1.5.2

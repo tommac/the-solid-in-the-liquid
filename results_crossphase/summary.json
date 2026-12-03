@@ -1,0 +1,86 @@
+{
+ "T1": {
+  "n_direct_substances": 16,
+  "strict_in_range": {
+   "Nitrogen": -0.01707394485810776,
+   "Argon": -0.015046577221382806
+  },
+  "strict_all": {
+   "Oxygen": 0.007560988881272879,
+   "Nitrogen": -0.01707394485810776,
+   "Argon": -0.015046577221382806
+  },
+  "median_abs_strict_in_range": 0.016060261039745283,
+  "near_in_range": {
+   "Nitrogen": -0.01707394485810776,
+   "CycloHexane": -0.009262507154592647,
+   "Methanol": 0.0013999729607609979,
+   "Argon": -0.015046577221382806,
+   "Xenon": 0.005077798588348781
+  },
+  "near_all": {
+   "Oxygen": 0.007560988881272879,
+   "Nitrogen": -0.01707394485810776,
+   "CycloHexane": -0.009262507154592647,
+   "CarbonDioxide": -0.03336609142922953,
+   "Benzene": 0.014295794824943808,
+   "Chlorine": 0.06902033763942339,
+   "Methanol": 0.0013999729607609979,
+   "Argon": -0.015046577221382806,
+   "Krypton": 0.020570557560390057,
+   "Xenon": 0.005077798588348781
+  },
+  "median_abs_near_in_range": 0.009262507154592647,
+  "median_abs_near_all": 0.014671186023163307,
+  "max_abs_near_all": 0.06902033763942339,
+  "median_abs_all_substances": 0.011014598987034163,
+  "median_abs_all_in_range": 0.009262507154592647,
+  "n_all_in_range": 7,
+  "pass_mark": 0.015
+ },
+ "T2": {
+  "n": 7,
+  "n_tested": 6,
+  "errors": {
+   "Ethane, ordered \u2192 plastic I": -0.04944023960010957,
+   "Ethane, ordered \u2192 plastic I (Roder's heats)": 0.06936800987965608,
+   "Neopentane, II \u2192 plastic I": 0.1560780313661283,
+   "Oxygen, \u03b2 \u2192 \u03b3 (plastic)": 0.18478752622786643,
+   "Nitrogen, \u03b1 \u2192 \u03b2 (plastic)": 0.8004298747330321,
+   "CarbonMonoxide, \u03b1 \u2192 \u03b2 (plastic)": 1.2187681382863333
+  },
+  "in_range": {
+   "Ethane, ordered \u2192 plastic I": true,
+   "Ethane, ordered \u2192 plastic I (Roder's heats)": true,
+   "Neopentane, II \u2192 plastic I": false,
+   "Oxygen, \u03b2 \u2192 \u03b3 (plastic)": false,
+   "Nitrogen, \u03b1 \u2192 \u03b2 (plastic)": true,
+   "CarbonMonoxide, \u03b1 \u2192 \u03b2 (plastic)": false
+  },
+  "median_abs_all": 0.17043277879699736,
+  "median_abs_primary": 0.06936800987965608,
+  "n_primary": 3,
+  "pass_mark": 0.25
+ },
+ "T3": {
+  "n": 39,
+  "n_counted": 15,
+  "counted_substances": [
+   "Argon",
+   "CycloHexane",
+   "Methane",
+   "Nitrogen"
+  ],
+  "median_abs_alpha_counted": 0.05165244608929109,
+  "n_alpha_counted": 5,
+  "median_abs_KT_counted": 0.03664960150087382,
+  "n_KT_counted": 3,
+  "median_abs_KS_counted": 0.04868690192541458,
+  "n_KS_counted": 5,
+  "median_abs_stiffness_counted": 0.0426682517131442,
+  "median_abs_betaV_counted": 0.1176576048225535,
+  "median_abs_all": 0.12714535412719613,
+  "pass_alpha": 0.25,
+  "pass_KT": 0.3
+ }
+}

@@ -1,0 +1,28 @@
+substance,phase,T_meas,T_over_Tt,V_meas,V_pred,route,density_error,in_eos_range,x_pred,x_meas,kind,method,source,url,note,closest_to_Tt
+Oxygen,"gamma (cubic, rotator)",54.361,0.9999999999999999,23.69,23.51222433324236,closure at T_t,0.007560988881272879,False,0.0403149221310688,0.03305875392777824,direct,x-ray volumes (Barrett et al.) extrapolated to the triple point; 23.69 +/- 0.05,Rod78,,,True
+Nitrogen,"beta (hcp, rotator)",63.15,0.9999841649380057,29.278293393449,29.786872817429256,closure at T_t,-0.01707394485810776,True,0.07787865683369011,0.09362290579939592,direct,"neutron powder diffraction; authors' fit V_cell = 86.5(3) + 0.170(6) T A^3, 36-64 K",MHB20,,absolute scale of a neutron powder instrument; 1.5 % below the Clausius-Clapeyron value of [CDC75],True
+Methane,"I (fcc, rotator)",80.0,0.8820860452885028,31.947456731799996,32.360594435694956,harmonic isobar,-0.012766690819475679,True,nan,nan,direct,"neutron powder diffraction; authors' fit V_cell = 200.2(4) + 0.03(1) T + 0.0015(3) T^2 A^3, 22-80 K",MHB20,,,True
+CycloHexane,"I (fcc, rotator)",255.0,0.9124414069488674,99.5309314109,100.46145636928127,harmonic isobar,-0.009262507154592647,True,nan,nan,direct,"single-crystal x-ray, cubic a = 8.712(4) A",BC23,,,True
+Nitrogen,"beta (hcp, rotator)",46.0,0.7284128517363145,28.24685123478,28.578728762778713,harmonic isobar,-0.011612746345490144,True,nan,nan,direct,"x-ray, hexagonal cell a = 4.05, c = 6.604 A",SM70,,,False
+CarbonDioxide,Pa-3,195.0,0.9003102607667872,28.113123870827,29.0835275087691,harmonic isobar,-0.03336609142922953,False,nan,nan,direct,"authors' fit to measured densities, upper end of its range",Man17,,,True
+CarbonDioxide,Pa-3,150.0,0.6925463544359902,27.143152304973835,28.6000797972248,harmonic isobar,-0.05094137857588554,False,nan,nan,direct,authors' fit to measured densities,Man17,,,False
+Ethylene,P2_1/n,85.0,0.8173941474579042,37.39233655934744,37.448830910920655,harmonic isobar,-0.0015085745055057886,False,nan,nan,direct,"single-crystal x-ray, a = 4.626, b = 6.620, c = 4.067 A, beta = 94.39 deg",VNV79,,,True
+Benzene,Pbca,270.15,0.9694122881933729,76.36228112104071,75.28600780033796,harmonic isobar,0.014295794824943808,False,nan,nan,direct,"x-ray, a = 7.460, b = 9.666, c = 7.034 A",CCS58,,,True
+CycloHexane,"I (fcc, rotator)",195.0,0.6977493111961928,96.0949058076537,98.46022062381202,harmonic isobar,-0.024023050133063384,True,nan,nan,direct,"x-ray, cubic a = 8.61(2) A",KFAR73,,"cell edge uncertain by 0.02 A, i.e. 0.7 % in volume",False
+Ammonia,P2_13,171.15,0.8754699608685644,20.42082158037532,19.12039171432892,harmonic isobar,0.06801272094608035,False,nan,nan,direct,"powder x-ray, cubic a = 5.138 A at -102 C",OT59,,,True
+Chlorine,Cmca,160.0,0.9293075729274118,35.075657749582,32.81102942067028,harmonic isobar,0.06902033763942339,False,nan,nan,direct,neutron powder diffraction,PHT84,,,True
+Toluene,P2_1/c,150.0,0.8426966292134831,86.15425124774998,86.71329995384963,harmonic isobar,-0.006447092964945167,False,nan,nan,direct,single-crystal x-ray,NSR10,,,True
+Methanol,beta,160.0,0.9111098456807698,32.33287374043999,32.28767187285208,harmonic isobar,0.0013999729607609979,True,nan,nan,direct,single-crystal x-ray (high-temperature phase),KDB08,,,True
+Ethanol,Pc,87.0,0.5468258956631049,44.9552807734,45.06404469114375,harmonic isobar,-0.00241354096129609,False,nan,nan,direct,single-crystal x-ray,Jon76,,,True
+Nitrogen,"beta (hcp, rotator)",63.148,0.9999524948140172,29.72,29.786704274674133,closure at T_t,-0.0022393976204627686,True,0.07788387446337175,0.07994885912068883,cc,liquid volume minus Clausius-Clapeyron volume change (2.50),CDC75,,,False
+Methane,"I (fcc, rotator)",90.688,0.9999327409390467,32.87,32.91817860697542,closure at T_t,-0.0014635866568027955,True,0.0736194225129625,0.0749752607652937,cc,liquid volume minus Clausius-Clapeyron volume change (2.66),CDC75,,,False
+Argon,fcc,83.0,0.9903825501754051,24.5882939367175,24.963915417799488,closure at T_t,-0.015046577221382806,True,0.11464865269862634,0.12797016011385176,direct,x-ray lattice parameter a = 5.46612 A,Sch73,,,True
+Argon,fcc,77.0,0.9187886308856168,24.284,24.65532475513433,harmonic isobar,-0.015060631276292757,True,nan,nan,direct,"P = 0 volume of the isotherm, normalised to x-ray data",And72,,,False
+Argon,fcc,60.0,0.7159391928978832,23.627,23.94745298728066,harmonic isobar,-0.01338150606040922,True,nan,nan,direct,same,And72,,,False
+Argon,fcc,40.0,0.4772927952652555,23.035,23.30045659295768,harmonic isobar,-0.01139276356661234,True,nan,nan,direct,same,And72,,,False
+Krypton,fcc,110.0,0.9501597996026605,29.686,29.087650804822868,harmonic isobar,0.020570557560390057,False,nan,nan,direct,"P = 0 volume of the isotherm, normalised to x-ray data",And72,,,True
+Krypton,fcc,100.0,0.8637816360024186,29.283,27.776796097060544,harmonic isobar,0.054225256853825954,False,nan,nan,direct,same,And72,,,False
+Xenon,fcc,158.8,0.9838909541511772,38.502,38.30748232035053,harmonic isobar,0.005077798588348781,True,nan,nan,direct,"P = 0 volume of the isotherm, normalised to dilatometric data",And72,,,True
+Xenon,fcc,140.0,0.8674101610904584,37.653,35.97260499993526,harmonic isobar,0.046713186327978384,True,nan,nan,direct,same,And72,,,False
+Neon,fcc,19.9,0.8102605863192182,13.759,13.659401215147398,harmonic isobar,0.007291592309489614,True,nan,nan,direct,P = 0 volume of the isotherm,And72,,,True
+Neon,fcc,13.5,0.5496742671009771,13.49,13.176567615280517,harmonic isobar,0.02378710403732187,True,nan,nan,direct,same,And72,,,False

@@ -1,0 +1,434 @@
+{
+ "AC76": {
+  "doi": "10.1246/cl.1976.683",
+  "title": "CALORIMETRIC STUDY OF THE PHASE CHANGES IN SOLID ETHANE",
+  "year": "1976",
+  "first_author": "Atake",
+  "journal": "Chemistry Letters",
+  "volume": "5",
+  "page": "683"
+ },
+ "AKC78": {
+  "doi": "10.1063/1.436539",
+  "title": "Brillouin scattering in single crystals of plastic cyclohexane",
+  "year": "1978",
+  "first_author": "Ahmad",
+  "journal": "The Journal of Chemical Physics",
+  "volume": "69",
+  "page": "5468"
+ },
+ "AKC89": {
+  "doi": "10.1063/1.456276",
+  "title": "Elastic constants of α-CO by Brillouin spectroscopy",
+  "year": "1989",
+  "first_author": "Askarpour",
+  "journal": "The Journal of Chemical Physics",
+  "volume": "90",
+  "page": "7014"
+ },
+ "AOP14": {
+  "doi": "10.1103/physrevb.90.094106",
+  "title": "Isomorph invariance of the structure and dynamics of classical crystals",
+  "year": "2014",
+  "first_author": "Albrechtsen",
+  "journal": "Physical Review B",
+  "volume": "90",
+  "page": "094106"
+ },
+ "BC23": {
+  "doi": "10.1107/s2414314623001141",
+  "title": "Cyclohexane plastic phase I: single-crystal diffraction images and new structural model",
+  "year": "2023",
+  "first_author": "Bernès",
+  "journal": "IUCrData",
+  "volume": "8",
+  "page": "x230114"
+ },
+ "BPG08": {
+  "doi": "10.1063/1.2982247",
+  "title": "Pressure-energy correlations in liquids. I. Results from computer simulations",
+  "year": "2008",
+  "first_author": "Bailey",
+  "journal": "The Journal of Chemical Physics",
+  "volume": "129",
+  "page": "184507"
+ },
+ "BS73": {
+  "doi": "10.1007/bf00654952",
+  "title": "NQR study of the ?-? ordering transition in solid nitrogen as a function of pressure",
+  "year": "1973",
+  "first_author": "Brookeman",
+  "journal": "Journal of Low Temperature Physics",
+  "volume": "12",
+  "page": "491"
+ },
+ "Bel14": {
+  "doi": "10.1021/ie4033999",
+  "title": "Pure and Pseudo-pure Fluid Thermophysical Property Evaluation and the Open-Source Thermophysical Property Library CoolProp",
+  "year": "2014",
+  "first_author": "Bell",
+  "journal": "Industrial &amp; Engineering Chemistry Research",
+  "volume": "53",
+  "page": "2498"
+ },
+ "CCS58": {
+  "doi": "10.1098/rspa.1958.0167",
+  "title": "The crystal structure of benzene at — 3°C",
+  "year": "1958",
+  "first_author": "Cox",
+  "journal": "Proceedings of the Royal Society of London. Series A. Mathematical and Physical Sciences",
+  "volume": "247",
+  "page": "1"
+ },
+ "CDC75": {
+  "doi": "10.1103/physrevb.11.3972",
+  "title": "Melting parameters of methane and nitrogen from 0 to 10 kbar",
+  "year": "1975",
+  "first_author": "Cheng",
+  "journal": "Physical Review B",
+  "volume": "11",
+  "page": "3972"
+ },
+ "Dyr14": {
+  "doi": "10.1021/jp501852b",
+  "title": "Hidden Scale Invariance in Condensed Matter",
+  "year": "2014",
+  "first_author": "Dyre",
+  "journal": "The Journal of Physical Chemistry B",
+  "volume": "118",
+  "page": "10007"
+ },
+ "ESM69": {
+  "doi": "10.1246/bcsj.42.84",
+  "title": "Thermodynamic Properties of Neopentane from 4°K to the Melting Point and Comparison with Spectroscopic Data",
+  "year": "1969",
+  "first_author": "Enokido",
+  "journal": "Bulletin of the Chemical Society of Japan",
+  "volume": "42",
+  "page": "84"
+ },
+ "FGS77": {
+  "doi": "10.1007/bf00658965",
+  "title": "Pressure dependence of the melting and ?-? phase transition temperatures of carbon monoxide",
+  "year": "1977",
+  "first_author": "Fukushima",
+  "journal": "Journal of Low Temperature Physics",
+  "volume": "28",
+  "page": "157"
+ },
+ "GJ29": {
+  "doi": "10.1021/ja01383a003",
+  "title": "THE HEAT CAPACITY OF OXYGEN FROM 12 °K. TO ITS BOILING POINT AND ITS HEAT OF VAPORIZATION. THE ENTROPY FROM SPECTROSCOPIC DATA",
+  "year": "1929",
+  "first_author": "Giauque",
+  "journal": "Journal of the American Chemical Society",
+  "volume": "51",
+  "page": "2300"
+ },
+ "GKC79": {
+  "doi": "10.1063/1.437514",
+  "title": "Brillouin scattering in single crystals of β-carbon monoxide: Determination of the elastic constants at the triple point",
+  "year": "1979",
+  "first_author": "Gammon",
+  "journal": "The Journal of Chemical Physics",
+  "volume": "70",
+  "page": "810"
+ },
+ "GS71": {
+  "doi": "10.1103/physrevb.4.4518",
+  "title": "Determination of the Elastic Constants of Xenon Single Crystals by Brillouin Scattering",
+  "year": "1971",
+  "first_author": "Gornall",
+  "journal": "Physical Review B",
+  "volume": "4",
+  "page": "4518"
+ },
+ "GS74": {
+  "doi": "10.1103/physrevb.10.3487",
+  "title": "Elastic constants of argon single crystals determined by Brillouin scattering",
+  "year": "1974",
+  "first_author": "Gewurtz",
+  "journal": "Physical Review B",
+  "volume": "10",
+  "page": "3487"
+ },
+ "GSP09": {
+  "doi": "10.1063/1.3265957",
+  "title": "Pressure-energy correlations in liquids. IV. “Isomorphs” in liquid phase diagrams",
+  "year": "2009",
+  "first_author": "Gnan",
+  "journal": "The Journal of Chemical Physics",
+  "volume": "131",
+  "page": "234504"
+ },
+ "HEW64": {
+  "doi": "10.1063/1.1725566",
+  "title": "Elastic Constants of Single-Crystal Benzene",
+  "year": "1964",
+  "first_author": "Heseltine",
+  "journal": "The Journal of Chemical Physics",
+  "volume": "40",
+  "page": "2584"
+ },
+ "HKD15": {
+  "doi": "10.1103/physrevb.92.174116",
+  "title": "Hidden scale invariance of metals",
+  "year": "2015",
+  "first_author": "Hummel",
+  "journal": "Physical Review B",
+  "volume": "92",
+  "page": "174116"
+ },
+ "Jon76": {
+  "doi": "10.1107/s0567740876002653",
+  "title": "Hydrogen bond studies. CXIII. The crystal structure of ethanol at 87 K",
+  "year": "1976",
+  "first_author": "Jönsson",
+  "journal": "Acta Crystallographica Section B Structural Crystallography and Crystal Chemistry",
+  "volume": "32",
+  "page": "232"
+ },
+ "KBPC85": {
+  "doi": "10.1063/1.448999",
+  "title": "Elastic constants of ammonia by Brillouin spectroscopy",
+  "year": "1985",
+  "first_author": "Kiefte",
+  "journal": "The Journal of Chemical Physics",
+  "volume": "83",
+  "page": "4738"
+ },
+ "KC75": {
+  "doi": "10.1063/1.430427",
+  "title": "Brillouin scattering in single crystals of γ-oxygen: Determination of the elastic constants at the triple point",
+  "year": "1975",
+  "first_author": "Kiefte",
+  "journal": "The Journal of Chemical Physics",
+  "volume": "62",
+  "page": "4780"
+ },
+ "KC76": {
+  "doi": "10.1063/1.432359",
+  "title": "Brillouin scattering in single crystals of β-nitrogen: Determination of the elastic constants in the triple point",
+  "year": "1976",
+  "first_author": "Kiefte",
+  "journal": "The Journal of Chemical Physics",
+  "volume": "64",
+  "page": "1816"
+ },
+ "KDB08": {
+  "doi": "10.1021/cg0701877",
+  "title": "Cocrystallization with Acetylene: Molecular Complex with Methanol",
+  "year": "2008",
+  "first_author": "Kirchner",
+  "journal": "Crystal Growth &amp; Design",
+  "volume": "8",
+  "page": "763"
+ },
+ "KFAR73": {
+  "doi": "10.1107/s0567740873002074",
+  "title": "Crystal structure of cyclohexane I and II",
+  "year": "1973",
+  "first_author": "Kahn",
+  "journal": "Acta Crystallographica Section B Structural Crystallography and Crystal Chemistry",
+  "volume": "29",
+  "page": "131"
+ },
+ "KGP08": {
+  "doi": "10.1063/1.3029759",
+  "title": "Structure, phase transitions, and thermal expansion of ethane C2H6",
+  "year": "2008",
+  "first_author": "Klimenko",
+  "journal": "Low Temperature Physics",
+  "volume": "34",
+  "page": "1038"
+ },
+ "LJMS76": {
+  "doi": "10.1103/physrevb.13.888",
+  "title": "Elastic constants of krypton single crystals determined by Brillouin scattering",
+  "year": "1976",
+  "first_author": "Landheer",
+  "journal": "Physical Review B",
+  "volume": "13",
+  "page": "888"
+ },
+ "Llo19": {
+  "doi": "10.1038/s41467-019-09730-9",
+  "title": "Colossal barocaloric effects near room temperature in plastic crystals of neopentylglycol",
+  "year": "2019",
+  "first_author": "Lloveras",
+  "journal": "Nature Communications",
+  "volume": "10",
+  "page": "1803"
+ },
+ "MHB20": {
+  "doi": "10.1107/s2052252520007460",
+  "title": "Re-examining the crystal structure behaviour of nitrogen and methane",
+  "year": "2020",
+  "first_author": "Maynard-Casely",
+  "journal": "IUCrJ",
+  "volume": "7",
+  "page": "844"
+ },
+ "MKLS75": {
+  "doi": "10.1103/physrevb.11.1705",
+  "title": "Elastic constants of neon single crystals determined by Brillouin scattering",
+  "year": "1975",
+  "first_author": "McLaren",
+  "journal": "Physical Review B",
+  "volume": "11",
+  "page": "1705"
+ },
+ "Man17": {
+  "doi": "10.1016/j.icarus.2017.03.012",
+  "title": "CO2 ice structure and density under Martian atmospheric conditions",
+  "year": "2017",
+  "first_author": "Mangan",
+  "journal": "Icarus",
+  "volume": "294",
+  "page": "201"
+ },
+ "NSR10": {
+  "doi": "10.1039/c001190h",
+  "title": "Directing role of functional groups in selective generation of C–H⋯π interactions: In situ cryo-crystallographic studies on benzyl derivatives",
+  "year": "2010",
+  "first_author": "Nayak",
+  "journal": "CrystEngComm",
+  "volume": "12",
+  "page": "3112"
+ },
+ "OT59": {
+  "doi": "10.1107/s0365110x59002420",
+  "title": "X-ray study of solid ammonia",
+  "year": "1959",
+  "first_author": "Olovsson",
+  "journal": "Acta Crystallographica",
+  "volume": "12",
+  "page": "832"
+ },
+ "PCB16": {
+  "doi": "10.1038/ncomms12386",
+  "title": "Thermodynamics of freezing and melting",
+  "year": "2016",
+  "first_author": "Pedersen",
+  "journal": "Nature Communications",
+  "volume": "7",
+  "page": "12386"
+ },
+ "PHT84": {
+  "doi": "10.1080/00268978400102741",
+  "title": "The temperature dependence of the crystal structures of the solid halogens, bromine and chlorine",
+  "year": "1984",
+  "first_author": "Powell",
+  "journal": "Molecular Physics",
+  "volume": "53",
+  "page": "929"
+ },
+ "Ped17": {
+  "doi": "10.21468/scipostphys.2.3.022",
+  "title": "Variation along liquid isomorphs of the driving force for crystallization",
+  "year": "2017",
+  "first_author": "Pedersen",
+  "journal": "SciPost Physics",
+  "volume": "2",
+  "page": "022"
+ },
+ "RH43": {
+  "doi": "10.1021/ja01248a047",
+  "title": "Thermal Data. XVII. The Heat Capacity, Entropy, and Free Energy of Formation of Cyclohexane. A New Method of Heat Transfer in Low Temperature Calorimetry",
+  "year": "1943",
+  "first_author": "Ruehrwein",
+  "journal": "Journal of the American Chemical Society",
+  "volume": "65",
+  "page": "1620"
+ },
+ "RS82": {
+  "doi": "10.1139/p82-037",
+  "title": "Elastic and photo-elastic constants of CH4 and CD4 obtained by Brillouin scattering",
+  "year": "1982",
+  "first_author": "Rand",
+  "journal": "Canadian Journal of Physics",
+  "volume": "60",
+  "page": "287"
+ },
+ "Rod76": {
+  "doi": "10.1063/1.433242",
+  "title": "The heats of transition of solid ethane",
+  "year": "1976",
+  "first_author": "Roder",
+  "journal": "The Journal of Chemical Physics",
+  "volume": "65",
+  "page": "1371"
+ },
+ "Rod78": {
+  "doi": "10.1063/1.555582",
+  "title": "The molar volume (density) of solid oxygen in equilibrium with vapor",
+  "year": "1978",
+  "first_author": "Roder",
+  "journal": "Journal of Physical and Chemical Reference Data",
+  "volume": "7",
+  "page": "949"
+ },
+ "SD14": {
+  "doi": "10.1063/1.4901215",
+  "title": "Simplicity of condensed matter at its core: Generic definition of a Roskilde-simple system",
+  "year": "2014",
+  "first_author": "Schrøder",
+  "journal": "The Journal of Chemical Physics",
+  "volume": "141",
+  "page": "204502"
+ },
+ "SI77": {
+  "doi": "10.1071/ph770631",
+  "title": "Theory of Melting: Thermodynamic Basis of Lindemann's Law",
+  "year": "1977",
+  "first_author": "Stacey",
+  "journal": "Australian Journal of Physics",
+  "volume": "30",
+  "page": "631"
+ },
+ "SM70": {
+  "doi": "10.1063/1.1672899",
+  "title": "Crystal Structures of the Three Modifications of Nitrogen 14 and Nitrogen 15 at High Pressure",
+  "year": "1970",
+  "first_author": "Schuch",
+  "journal": "The Journal of Chemical Physics",
+  "volume": "52",
+  "page": "6000"
+ },
+ "ST76": {
+  "doi": "10.1063/1.432236",
+  "title": "Phase transition and melting pressures of solid ethane",
+  "year": "1976",
+  "first_author": "Straty",
+  "journal": "The Journal of Chemical Physics",
+  "volume": "64",
+  "page": "859"
+ },
+ "Tim61": {
+  "doi": "10.1016/0022-3697(61)90076-2",
+  "title": "Plastic crystals: A historical review",
+  "year": "1961",
+  "first_author": "Timmermans",
+  "journal": "Journal of Physics and Chemistry of Solids",
+  "volume": "18",
+  "page": "1"
+ },
+ "VNV79": {
+  "doi": "10.1107/s0567740879009961",
+  "title": "Single-crystal structures and electron density distributions of ethane, ethylene and acetylene. III. Single-crystal X-ray structure determination of ethylene at 85 K",
+  "year": "1979",
+  "first_author": "Nes",
+  "journal": "Acta Crystallographica Section B Structural Crystallography and Crystal Chemistry",
+  "volume": "35",
+  "page": "2593"
+ },
+ "WPL84": {
+  "doi": "10.1515/zna-1984-0814",
+  "title": "Pressure Dependence of the Melting and Self Diffusion in 2,2-dimethylpropane, 2,2-dimethylpropionitrile, and 2-methylpropanol-2",
+  "year": "1984",
+  "first_author": "Woznyj",
+  "journal": "Zeitschrift für Naturforschung A",
+  "volume": "39",
+  "page": "800"
+ }
+}

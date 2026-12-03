@@ -30,7 +30,7 @@ def record(doi):
 def tex(s):
     s = re.sub(r"<[^>]+>", "", s)
     s = re.sub(r"\s+", " ", s).strip()
-    return s.replace("&amp;", "\\&").replace("&", "\\&").replace("%", "\\%").replace("#", "\\#")
+    return s.replace("&amp;", "&").replace("&", "\\&").replace("%", "\\%").replace("#", "\\#")
 
 
 MANUAL = {

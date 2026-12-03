@@ -31,11 +31,12 @@ INCLUDE = [
     "analysis/crossphase/gauge_test2.py", "analysis/crossphase/raregas_isobar.py", "analysis/crossphase/melting_volumes.py",
     "analysis/crossphase/make_tables2.py", "analysis/crossphase/make_figures2.py", "analysis/crossphase/figstyle.py",
     "analysis/crossphase/selftest.py", "analysis/crossphase/export_eos2.py", "analysis/crossphase/reference_dois.py",
-    "analysis/crossphase/reference_dois_check.py", "analysis/exploratory/probe_solid.py",
+    "analysis/crossphase/reference_dois_check.py", "analysis/crossphase/make_bib2.py", "analysis/exploratory/probe_solid.py",
     "data/solid_measurements.json", "data/eos_coefficients_crossphase.json", "data/reference_dois.json", "data/triple_point_table_raw.csv",
     "results_crossphase",
     "paper2/paper2_src.md", "paper2/build.py", "paper2/make_release2.py", "paper2/submission.json", "paper2/paper2.md", "paper2/paper2.html",
     "paper2/paper2.tex", "paper2/paper2.pdf", "paper2/figures", "paper2/web",
+    "paper2/references.bib",
 ]
 MOVE = {"paper2/anc/purefluid.py": "anc/purefluid.py", "paper2/anc/purephase.py": "anc/purephase.py", "paper2/anc/verify.py": "anc/verify.py",
         "paper2/anc/verification-output.txt": "anc/verification-output.txt", "paper/LICENSE-CC-BY-4.0.txt": "LICENSE"}

@@ -1,7 +1,7 @@
 # The Solid in the Liquid
 
 A pre-registered test of how much of a crystal can be computed from its liquid. Paper: [`paper2/paper2.pdf`](paper2/paper2.pdf)
-(also `paper2/paper2.md`, `paper2/paper2.html`). Version 1.0.0, 2026-12-03. Not peer reviewed.
+(also `paper2/paper2.md`, `paper2/paper2.html`). Version 1.0.1, 2026-12-04. Not peer reviewed.
 
 ## The claim that was tested
 

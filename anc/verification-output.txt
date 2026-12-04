@@ -61,6 +61,6 @@ Summary
     frozen predictions recomputed for 28 solids: largest relative deviation, volume 5.6e-10, crystal constant 1.8e-09, K_T/alpha_V/beta_V 2.0e-05, isobar 6.3e-10
     T1 27 rows; T2 7 rows; T3 38 rows recomputed; melting-curve volumes 15 points
     headline: density, median error over 16 substances 1.1 %; transitions, primary set median 7 % (as committed), all 17 %; adiabatic modulus, counted rows median 5 %
-    run time 3.2 s
+    run time 1.6 s
 
 [OK] the-solid-in-the-liquid: independent pure-Python replay reproduces the frozen predictions (28 solids), test T1 (27 rows), test T2 (7 transitions), test T3 (38 rows), the melting-curve volumes (15 points), the summary statistics (24) and 15 headline statements of the manuscript.

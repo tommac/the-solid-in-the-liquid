@@ -34,7 +34,7 @@ def tex(s):
 
 
 MANUAL = {
- "P1": '@misc{P1,\n  author = {Maciejewski, Tom},\n  title = {Melting on the Liquid\'s Line: a parameter-free link between the heat, the volume and the pressure dependence of melting},\n  year = {2026},\n  note = {Version 2. Code and manuscript: https://github.com/tommac/melting-on-the-liquids-line}\n}',
+ "P1": '@article{P1,\n  author = {Maciejewski, Tom},\n  title = {Melting on the Liquid\'s Line: A parameter-free link between the heat, the volume and the pressure dependence of melting, tested on reference equations of state},\n  journal = {certXiv: Journal of Certified and Reproducible Science},\n  volume = {1},\n  number = {12},\n  year = {2026},\n  url = {https://certxiv.org/abs/certxiv:2612.00020},\n  note = {certxiv:2612.00020. Code and data: https://github.com/tommac/melting-on-the-liquids-line}\n}',
  "chem": '@misc{chem,\n  author = {Bell, Caleb and contributors},\n  title = {chemicals: Chemical properties component of Chemical Engineering Design Library (ChEDL)},\n  year = {2024},\n  note = {Version 1.5.2. https://github.com/CalebBell/chemicals}\n}',
  "And72": '@phdthesis{And72,\n  author = {Anderson, M. S.},\n  title = {Experimental equations of state for solid neon, argon, krypton, and xenon},\n  school = {Iowa State University},\n  year = {1972},\n  note = {Ames Laboratory report IS-T-537, https://www.osti.gov/biblio/4658659. Journal version: M. S. Anderson and C. A. Swenson, J. Phys. Chem. Solids 36, 145 (1975)}\n}',
  "Sch73": '@techreport{Sch73,\n  author = {Schwalbe, L. A.},\n  title = {Equilibrium vacancy concentration measurements in solid argon},\n  institution = {University of Illinois},\n  number = {COO-1198-996},\n  year = {1973},\n  note = {Thesis. https://www.osti.gov/biblio/4365972}\n}',
